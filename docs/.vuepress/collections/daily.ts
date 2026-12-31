@@ -34,6 +34,14 @@ export default defineCollection({
       ]
     },
     {
+      text: '2027',
+      prefix: '2027/',
+      collapsed: false,
+      items: [
+        '202701',
+      ]
+    },
+    {
       text: '30DAY 推歌挑战',
       prefix: '2025/',
       collapsed: false,
